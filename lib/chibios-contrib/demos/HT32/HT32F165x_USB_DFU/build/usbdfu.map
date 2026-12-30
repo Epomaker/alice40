@@ -1,0 +1,1482 @@
+Archive member included to satisfy reference by file (symbol)
+
+d:/qmk_msys/mingw64/bin/../lib/gcc/arm-none-eabi/12.2.0/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-memset.o)
+                              C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o (memset)
+
+Discarded input sections
+
+ .data          0x00000000        0x0 ./build/obj/crt0_v7m.o
+ .bss           0x00000000        0x0 ./build/obj/crt0_v7m.o
+ .data          0x00000000        0x0 ./build/obj/vectors.o
+ .bss           0x00000000        0x0 ./build/obj/vectors.o
+ .data          0x00000000        0x0 ./build/obj/chcoreasm.o
+ .bss           0x00000000        0x0 ./build/obj/chcoreasm.o
+ .text          0x00000000        0x0 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .data          0x00000000        0x0 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .bss           0x00000000        0x0 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .data          0x00000000        0x0 d:/qmk_msys/mingw64/bin/../lib/gcc/arm-none-eabi/12.2.0/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 d:/qmk_msys/mingw64/bin/../lib/gcc/arm-none-eabi/12.2.0/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-memset.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+flash0           0x00000000         0x00008000
+flash1           0x00000000         0x00000000
+flash2           0x00000000         0x00000000
+flash3           0x00000000         0x00000000
+flash4           0x00000000         0x00000000
+flash5           0x00000000         0x00000000
+flash6           0x00000000         0x00000000
+flash7           0x00000000         0x00000000
+ram0             0x20000000         0x00002000
+ram1             0x00000000         0x00000000
+ram2             0x00000000         0x00000000
+ram3             0x00000000         0x00000000
+ram4             0x00000000         0x00000000
+ram5             0x00000000         0x00000000
+ram6             0x00000000         0x00000000
+ram7             0x00000000         0x00000000
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD ./build/obj/crt0_v7m.o
+LOAD ./build/obj/vectors.o
+LOAD ./build/obj/chcoreasm.o
+LOAD ./build/obj/crt1.o
+LOAD C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+LOAD ./build/obj/hal.o
+LOAD ./build/obj/hal_st.o
+LOAD ./build/obj/hal_buffers.o
+LOAD ./build/obj/hal_queues.o
+LOAD ./build/obj/hal_flash.o
+LOAD ./build/obj/hal_mmcsd.o
+LOAD ./build/obj/hal_adc.o
+LOAD ./build/obj/hal_can.o
+LOAD ./build/obj/hal_crypto.o
+LOAD ./build/obj/hal_dac.o
+LOAD ./build/obj/hal_efl.o
+LOAD ./build/obj/hal_gpt.o
+LOAD ./build/obj/hal_i2c.o
+LOAD ./build/obj/hal_i2s.o
+LOAD ./build/obj/hal_icu.o
+LOAD ./build/obj/hal_mac.o
+LOAD ./build/obj/hal_mmc_spi.o
+LOAD ./build/obj/hal_pal.o
+LOAD ./build/obj/hal_pwm.o
+LOAD ./build/obj/hal_rtc.o
+LOAD ./build/obj/hal_sdc.o
+LOAD ./build/obj/hal_serial.o
+LOAD ./build/obj/hal_serial_usb.o
+LOAD ./build/obj/hal_sio.o
+LOAD ./build/obj/hal_spi.o
+LOAD ./build/obj/hal_trng.o
+LOAD ./build/obj/hal_uart.o
+LOAD ./build/obj/hal_usb.o
+LOAD ./build/obj/hal_wdg.o
+LOAD ./build/obj/hal_wspi.o
+LOAD ./build/obj/nvic.o
+LOAD ./build/obj/hal_lld.o
+LOAD ./build/obj/hal_st_lld.o
+LOAD ./build/obj/hal_gpt_lld.o
+LOAD ./build/obj/hal_pwm_lld.o
+LOAD ./build/obj/hal_spi_lld.o
+LOAD ./build/obj/hal_pal_lld.o
+LOAD ./build/obj/hal_usb_lld.o
+LOAD ./build/obj/hal_serial_lld.o
+LOAD ./build/obj/hal_uart_lld.o
+LOAD ./build/obj/hal_wdg_lld.o
+LOAD ./build/obj/board.o
+LOAD ./build/obj/osal.o
+LOAD ./build/obj/chsys.o
+LOAD ./build/obj/chrfcu.o
+LOAD ./build/obj/chdebug.o
+LOAD ./build/obj/chtrace.o
+LOAD ./build/obj/chvt.o
+LOAD ./build/obj/chschd.o
+LOAD ./build/obj/chinstances.o
+LOAD ./build/obj/chthreads.o
+LOAD ./build/obj/chtm.o
+LOAD ./build/obj/chstats.o
+LOAD ./build/obj/chregistry.o
+LOAD ./build/obj/chsem.o
+LOAD ./build/obj/chmtx.o
+LOAD ./build/obj/chcond.o
+LOAD ./build/obj/chevents.o
+LOAD ./build/obj/chmsg.o
+LOAD ./build/obj/chdynamic.o
+LOAD ./build/obj/chmemchecks.o
+LOAD ./build/obj/chmboxes.o
+LOAD ./build/obj/chmemcore.o
+LOAD ./build/obj/chmemheaps.o
+LOAD ./build/obj/chmempools.o
+LOAD ./build/obj/chpipes.o
+LOAD ./build/obj/chobjcaches.o
+LOAD ./build/obj/chdelegates.o
+LOAD ./build/obj/chfactory.o
+LOAD ./build/obj/chcore.o
+LOAD ./build/obj/dfu_target.o
+LOAD ./build/obj/usbdfu.o
+LOAD ./build/obj/main.o
+
+.mstack         0x20000000      0x400
+                0x20000000                        . = ALIGN (0x8)
+                0x20000000                        __main_stack_base__ = .
+                0x20000400                        . = (. + __main_stack_size__)
+ *fill*         0x20000000      0x400 
+                0x20000400                        . = ALIGN (0x8)
+                0x20000400                        __main_stack_end__ = .
+
+.pstack         0x20000400      0x400
+                0x20000400                        . = ALIGN (0x8)
+                0x20000400                        __process_stack_base__ = .
+                0x20000400                        __main_thread_stack_base__ = .
+                0x20000800                        . = (. + __process_stack_size__)
+ *fill*         0x20000400      0x400 
+                0x20000800                        . = ALIGN (0x8)
+                0x20000800                        __process_stack_end__ = .
+                0x20000800                        __main_thread_stack_end__ = .
+
+.vectors        0x00000000      0x160
+                0x00000000                        __textvectors_base__ = LOADADDR (.vectors)
+                0x00000000                        __vectors_base__ = .
+ *(.vectors)
+ .vectors       0x00000000      0x160 ./build/obj/vectors.o
+                0x00000000                _vectors
+                0x00000160                        __vectors_end__ = .
+
+.xtors          0x00000160        0x0
+                0x00000160                        __init_array_base__ = .
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array)
+                0x00000160                        __init_array_end__ = .
+                0x00000160                        __fini_array_base__ = .
+ *(.fini_array)
+ *(SORT_BY_NAME(.fini_array.*))
+                0x00000160                        __fini_array_end__ = .
+
+.text           0x00000160     0x13a0
+                0x00000160                        __text_base__ = .
+ *(.text)
+ .text          0x00000160       0xd8 ./build/obj/crt0_v7m.o
+                0x00000160                _crt0_entry
+ .text          0x00000238        0x8 ./build/obj/vectors.o
+                0x00000238                Reset_Handler
+                0x0000023a                VectorE8
+                0x0000023a                Vector9C
+                0x0000023a                VectorAC
+                0x0000023a                DebugMon_Handler
+                0x0000023a                Vector5C
+                0x0000023a                Vector11C
+                0x0000023a                HardFault_Handler
+                0x0000023a                Vector8C
+                0x0000023a                VectorDC
+                0x0000023a                PendSV_Handler
+                0x0000023a                NMI_Handler
+                0x0000023a                Vector110
+                0x0000023a                Vector120
+                0x0000023a                VectorC8
+                0x0000023a                Vector94
+                0x0000023a                VectorA8
+                0x0000023a                VectorB4
+                0x0000023a                Vector74
+                0x0000023a                UsageFault_Handler
+                0x0000023a                VectorEC
+                0x0000023a                Vector40
+                0x0000023a                VectorF8
+                0x0000023a                Vector108
+                0x0000023a                VectorBC
+                0x0000023a                Vector150
+                0x0000023a                Vector124
+                0x0000023a                Vector148
+                0x0000023a                Vector118
+                0x0000023a                Vector64
+                0x0000023a                Vector58
+                0x0000023a                VectorCC
+                0x0000023a                Vector54
+                0x0000023a                Vector98
+                0x0000023a                VectorD8
+                0x0000023a                Vector138
+                0x0000023a                Vector24
+                0x0000023a                Vector84
+                0x0000023a                SecureFault_Handler
+                0x0000023a                VectorD0
+                0x0000023a                Vector140
+                0x0000023a                VectorE4
+                0x0000023a                VectorC0
+                0x0000023a                Vector158
+                0x0000023a                Vector130
+                0x0000023a                Vector134
+                0x0000023a                VectorF0
+                0x0000023a                Vector12C
+                0x0000023a                Vector13C
+                0x0000023a                Vector100
+                0x0000023a                VectorE0
+                0x0000023a                VectorF4
+                0x0000023a                MemManage_Handler
+                0x0000023a                Vector6C
+                0x0000023a                VectorA0
+                0x0000023a                VectorC4
+                0x0000023a                Vector7C
+                0x0000023a                VectorB0
+                0x0000023a                Vector90
+                0x0000023a                Vector60
+                0x0000023a                Vector48
+                0x0000023a                Vector70
+                0x0000023a                VectorD4
+                0x0000023a                Vector4C
+                0x0000023a                Vector144
+                0x0000023a                Vector80
+                0x0000023a                Vector15C
+                0x0000023a                Vector68
+                0x0000023a                Vector78
+                0x0000023a                VectorA4
+                0x0000023a                Vector88
+                0x0000023a                Vector104
+                0x0000023a                Vector10C
+                0x0000023a                Vector14C
+                0x0000023a                BusFault_Handler
+                0x0000023a                Vector50
+                0x0000023a                Vector154
+                0x0000023a                Vector44
+                0x0000023a                Vector28
+                0x0000023a                VectorB8
+                0x0000023a                VectorFC
+                0x0000023a                Vector34
+                0x0000023a                Vector128
+                0x0000023a                Vector20
+                0x0000023e                _unhandled_exception
+ .text          0x00000240       0x2a ./build/obj/chcoreasm.o
+                0x00000240                __port_switch
+                0x00000250                __port_thread_start
+                0x00000262                __port_switch_from_isr
+                0x00000266                __port_exit_from_isr
+ *fill*         0x0000026a        0x2 
+ .text          0x0000026c       0xa0 d:/qmk_msys/mingw64/bin/../lib/gcc/arm-none-eabi/12.2.0/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-memset.o)
+                0x0000026c                memset
+ *(.text.*)
+ .text.usb_packet_transmit
+                0x0000030c       0x80 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.__idle_thread
+                0x0000038c        0x2 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ *fill*         0x0000038e        0x2 
+ .text.chCoreAllocFromTop
+                0x00000390       0x34 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.chCoreAllocAlignedI
+                0x000003c4       0x20 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.__port_irq_epilogue
+                0x000003e4       0x4c C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.get_descriptor
+                0x00000430       0x34 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.dfu_on_download_request
+                0x00000464       0x2c C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.dfu_on_download_complete
+                0x00000490        0xc C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.dfu_on_manifest_request
+                0x0000049c        0xc C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.dfu_on_detach_complete
+                0x000004a8       0x18 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.request_handler
+                0x000004c0      0x164 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.usb_packet_receive.constprop.0
+                0x00000624       0x94 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.usbStartTransmitI.constprop.0
+                0x000006b8       0x20 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text._usb_ep0out
+                0x000006d8       0x74 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.usbStartReceiveI.constprop.0
+                0x0000074c       0x3c C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text._usb_ep0in
+                0x00000788       0xa4 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.chSchGoSleepS
+                0x0000082c       0x20 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.ch_dlist_insert.constprop.0
+                0x0000084c       0x30 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.chSchGoSleepTimeoutS.constprop.0.isra.0
+                0x0000087c       0x44 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.__sch_ready_behind.isra.0
+                0x000008c0       0x1e C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.__sch_wakeup
+                0x000008de       0x4e C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.chThdResumeI
+                0x0000092c       0x12 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ *fill*         0x0000093e        0x2 
+ .text._usb_ep0setup
+                0x00000940      0x374 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .text.__cpu_init
+                0x00000cb4        0x2 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                0x00000cb4                __cpu_init
+ .text.__early_init
+                0x00000cb6        0x2 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                0x00000cb6                __early_init
+ .text.__late_init
+                0x00000cb8        0x2 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                0x00000cb8                __late_init
+ .text.__default_exit
+                0x00000cba        0x2 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                0x00000cba                __default_exit
+ .text.__init_ram_areas
+                0x00000cbc       0x58 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                0x00000cbc                __init_ram_areas
+ .text.SysTick_Handler
+                0x00000d14       0x64 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                0x00000d14                SysTick_Handler
+ .text.Vector114
+                0x00000d78      0x354 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                0x00000d78                Vector114
+ .text.chSchDoPreemption
+                0x000010cc       0x3c C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                0x000010cc                chSchDoPreemption
+ .text.chThdExit
+                0x00001108       0x48 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                0x00001108                chThdExit
+ .text.SVC_Handler
+                0x00001150       0x12 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                0x00001150                SVC_Handler
+ *fill*         0x00001162        0x2 
+ .text.startup.main
+                0x00001164      0x39c C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                0x00001164                main
+ *(.glue_7t)
+ .glue_7t       0x00001500        0x0 linker stubs
+ *(.glue_7)
+ .glue_7        0x00001500        0x0 linker stubs
+ *(.gcc*)
+                0x00001500                        __text_end__ = .
+
+.vfp11_veneer   0x00001500        0x0
+ .vfp11_veneer  0x00001500        0x0 linker stubs
+
+.v4_bx          0x00001500        0x0
+ .v4_bx         0x00001500        0x0 linker stubs
+
+.iplt           0x00001500        0x0
+ .iplt          0x00001500        0x0 ./build/obj/crt0_v7m.o
+
+.rodata         0x00001500      0x1f4
+                0x00001500                        __rodata_base__ = .
+ *(.rodata)
+ *(.rodata.*)
+ .rodata.main.str1.1
+                0x00001500        0x8 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                  0x5 (size before relaxing)
+ .rodata.dfu_configuration_descriptor_data
+                0x00001508       0x1b C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .rodata.dfu_device_descriptor_data
+                0x00001523       0x12 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .rodata.dfu_string3
+                0x00001535        0x8 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .rodata.dfu_string2
+                0x0000153d       0x10 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .rodata.dfu_string1
+                0x0000154d        0xe C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .rodata.dfu_string0
+                0x0000155b        0x4 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ *fill*         0x0000155f        0x1 
+ .rodata.pal_default_config
+                0x00001560       0x68 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .rodata.ch_debug
+                0x000015c8       0x2c C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .rodata.str1.1
+                0x000015f4        0x3 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .rodata.ch_core0_cfg
+                0x000015f4       0x14 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .rodata.usbcfg
+                0x00001608       0x10 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .rodata.dfu_configuration_descriptor
+                0x00001618        0x8 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .rodata.dfu_device_descriptor
+                0x00001620        0x8 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .rodata.dfu_strings
+                0x00001628       0x20 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .rodata.ep0config
+                0x00001648       0x24 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .rodata.active_status
+                0x0000166c        0x2 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .rodata.halted_status
+                0x0000166e        0x2 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .rodata.zero_status
+                0x00001670        0x2 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ *fill*         0x00001672        0x2 
+ .rodata.ram_areas
+                0x00001674       0x80 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                0x000016f4                        . = ALIGN (0x4)
+                0x000016f4                        __rodata_end__ = .
+
+.rel.dyn        0x000016f4        0x0
+ .rel.iplt      0x000016f4        0x0 ./build/obj/crt0_v7m.o
+
+.ARM.extab
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+
+.ARM.exidx      0x000016f4        0x0
+                0x000016f4                        __exidx_base__ = .
+                0x000016f4                        __exidx_start = .
+ *(.ARM.exidx* .gnu.linkonce.armexidx.*)
+                0x000016f4                        __exidx_end__ = .
+                0x000016f4                        __exidx_end = .
+
+.eh_frame_hdr
+ *(.eh_frame_hdr)
+
+.eh_frame
+ *(.eh_frame)
+
+.data           0x20000800        0x4 load address 0x000016f4
+                [!provide]                        PROVIDE (_textdata = LOADADDR (.data))
+                [!provide]                        PROVIDE (_data = .)
+                0x000016f4                        __textdata_base__ = LOADADDR (.data)
+                0x20000800                        __data_base__ = .
+ *(.data)
+ *(.data.*)
+ .data.currentState
+                0x20000800        0x1 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ *(.ramtext)
+                0x20000804                        . = ALIGN (0x4)
+ *fill*         0x20000801        0x3 
+                [!provide]                        PROVIDE (_edata = .)
+                0x20000804                        __data_end__ = .
+
+.igot.plt       0x20000804        0x0 load address 0x000016f8
+ .igot.plt      0x20000804        0x0 ./build/obj/crt0_v7m.o
+
+.bss            0x20000808      0x3d0 load address 0x000016f8
+                0x20000808                        __bss_base__ = .
+ *(.bss)
+ *(.bss.*)
+ .bss.ch_c0_idle_thread_wa
+                0x20000808      0x130 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .bss.ep0_state
+                0x20000938       0x14 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .bss.default_heap
+                0x2000094c       0x24 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .bss.ch_factory
+                0x20000970       0x48 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .bss.status_response_buffer.0
+                0x200009b8        0x6 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .bss.fw_buffer
+                0x200009be      0x100 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .bss.currentStatus
+                0x20000abe        0x1 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ *fill*         0x20000abf        0x1 
+ .bss.dfu_download_size
+                0x20000ac0        0x4 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .bss.current_dfu_offset
+                0x20000ac4        0x4 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .bss.ch_memcore
+                0x20000ac8        0x8 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .bss.USBD1     0x20000ad0       0x84 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .bss.ch0       0x20000b54       0x84 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ *(COMMON)
+                0x20000bd8                        . = ALIGN (0x4)
+                0x20000bd8                        __bss_end__ = .
+                [!provide]                        PROVIDE (end = .)
+                0x20000000                        __ram0_base__ = ORIGIN (ram0)
+                0x00002000                        __ram0_size__ = LENGTH (ram0)
+                0x20002000                        __ram0_end__ = (__ram0_base__ + __ram0_size__)
+                0x00000000                        __ram1_base__ = ORIGIN (ram1)
+                0x00000000                        __ram1_size__ = LENGTH (ram1)
+                0x00000000                        __ram1_end__ = (__ram1_base__ + __ram1_size__)
+                0x00000000                        __ram2_base__ = ORIGIN (ram2)
+                0x00000000                        __ram2_size__ = LENGTH (ram2)
+                0x00000000                        __ram2_end__ = (__ram2_base__ + __ram2_size__)
+                0x00000000                        __ram3_base__ = ORIGIN (ram3)
+                0x00000000                        __ram3_size__ = LENGTH (ram3)
+                0x00000000                        __ram3_end__ = (__ram3_base__ + __ram3_size__)
+                0x00000000                        __ram4_base__ = ORIGIN (ram4)
+                0x00000000                        __ram4_size__ = LENGTH (ram4)
+                0x00000000                        __ram4_end__ = (__ram4_base__ + __ram4_size__)
+                0x00000000                        __ram5_base__ = ORIGIN (ram5)
+                0x00000000                        __ram5_size__ = LENGTH (ram5)
+                0x00000000                        __ram5_end__ = (__ram5_base__ + __ram5_size__)
+                0x00000000                        __ram6_base__ = ORIGIN (ram6)
+                0x00000000                        __ram6_size__ = LENGTH (ram6)
+                0x00000000                        __ram6_end__ = (__ram6_base__ + __ram6_size__)
+                0x00000000                        __ram7_base__ = ORIGIN (ram7)
+                0x00000000                        __ram7_size__ = LENGTH (ram7)
+                0x00000000                        __ram7_end__ = (__ram7_base__ + __ram7_size__)
+                0x00000000                        __flash0_base__ = ORIGIN (flash0)
+                0x00008000                        __flash0_size__ = LENGTH (flash0)
+                0x00008000                        __flash0_end__ = (__flash0_base__ + __flash0_size__)
+                0x00000000                        __flash1_base__ = ORIGIN (flash1)
+                0x00000000                        __flash1_size__ = LENGTH (flash1)
+                0x00000000                        __flash1_end__ = (__flash1_base__ + __flash1_size__)
+                0x00000000                        __flash2_base__ = ORIGIN (flash2)
+                0x00000000                        __flash2_size__ = LENGTH (flash2)
+                0x00000000                        __flash2_end__ = (__flash2_base__ + __flash2_size__)
+                0x00000000                        __flash3_base__ = ORIGIN (flash3)
+                0x00000000                        __flash3_size__ = LENGTH (flash3)
+                0x00000000                        __flash3_end__ = (__flash3_base__ + __flash3_size__)
+                0x00000000                        __flash4_base__ = ORIGIN (flash4)
+                0x00000000                        __flash4_size__ = LENGTH (flash4)
+                0x00000000                        __flash4_end__ = (__flash4_base__ + __flash4_size__)
+                0x00000000                        __flash5_base__ = ORIGIN (flash5)
+                0x00000000                        __flash5_size__ = LENGTH (flash5)
+                0x00000000                        __flash5_end__ = (__flash5_base__ + __flash5_size__)
+                0x00000000                        __flash6_base__ = ORIGIN (flash6)
+                0x00000000                        __flash6_size__ = LENGTH (flash6)
+                0x00000000                        __flash6_end__ = (__flash6_base__ + __flash6_size__)
+                0x00000000                        __flash7_base__ = ORIGIN (flash7)
+                0x00000000                        __flash7_size__ = LENGTH (flash7)
+                0x00000000                        __flash7_end__ = (__flash7_base__ + __flash7_size__)
+
+.ram0_init      0x20000bd8        0x0 load address 0x000016f8
+                0x000016f8                        __ram0_init_text__ = LOADADDR (.ram0_init)
+                0x20000bd8                        __ram0_init__ = .
+ *(.ram0_init)
+ *(.ram0_init.*)
+                0x20000bd8                        . = ALIGN (0x4)
+
+.ram0           0x20000bd8        0x0 load address 0x000016f8
+                0x20000bd8                        __ram0_clear__ = .
+ *(.ram0_clear)
+ *(.ram0_clear.*)
+                0x20000bd8                        . = ALIGN (0x4)
+                0x20000bd8                        __ram0_noinit__ = .
+ *(.ram0)
+ *(.ram0.*)
+                0x20000bd8                        . = ALIGN (0x4)
+                0x20000bd8                        __ram0_free__ = .
+
+.ram1_init      0x00000000        0x0 load address 0x000016f8
+                0x000016f8                        __ram1_init_text__ = LOADADDR (.ram1_init)
+                0x00000000                        __ram1_init__ = .
+ *(.ram1_init)
+ *(.ram1_init.*)
+                0x00000000                        . = ALIGN (0x4)
+
+.ram1           0x00000000        0x0 load address 0x000016f8
+                0x00000000                        __ram1_clear__ = .
+ *(.ram1_clear)
+ *(.ram1_clear.*)
+                0x00000000                        . = ALIGN (0x4)
+                0x00000000                        __ram1_noinit__ = .
+ *(.ram1)
+ *(.ram1.*)
+                0x00000000                        . = ALIGN (0x4)
+                0x00000000                        __ram1_free__ = .
+
+.ram2_init      0x00000000        0x0 load address 0x000016f8
+                0x000016f8                        __ram2_init_text__ = LOADADDR (.ram2_init)
+                0x00000000                        __ram2_init__ = .
+ *(.ram2_init)
+ *(.ram2_init.*)
+                0x00000000                        . = ALIGN (0x4)
+
+.ram2           0x00000000        0x0 load address 0x000016f8
+                0x00000000                        __ram2_clear__ = .
+ *(.ram2_clear)
+ *(.ram2_clear.*)
+                0x00000000                        . = ALIGN (0x4)
+                0x00000000                        __ram2_noinit__ = .
+ *(.ram2)
+ *(.ram2.*)
+                0x00000000                        . = ALIGN (0x4)
+                0x00000000                        __ram2_free__ = .
+
+.ram3_init      0x00000000        0x0 load address 0x000016f8
+                0x000016f8                        __ram3_init_text__ = LOADADDR (.ram3_init)
+                0x00000000                        __ram3_init__ = .
+ *(.ram3_init)
+ *(.ram3_init.*)
+                0x00000000                        . = ALIGN (0x4)
+
+.ram3           0x00000000        0x0 load address 0x000016f8
+                0x00000000                        __ram3_clear__ = .
+ *(.ram3_clear)
+ *(.ram3_clear.*)
+                0x00000000                        . = ALIGN (0x4)
+                0x00000000                        __ram3_noinit__ = .
+ *(.ram3)
+ *(.ram3.*)
+                0x00000000                        . = ALIGN (0x4)
+                0x00000000                        __ram3_free__ = .
+
+.ram4_init      0x00000000        0x0 load address 0x000016f8
+                0x000016f8                        __ram4_init_text__ = LOADADDR (.ram4_init)
+                0x00000000                        __ram4_init__ = .
+ *(.ram4_init)
+ *(.ram4_init.*)
+                0x00000000                        . = ALIGN (0x4)
+
+.ram4           0x00000000        0x0 load address 0x000016f8
+                0x00000000                        __ram4_clear__ = .
+ *(.ram4_clear)
+ *(.ram4_clear.*)
+                0x00000000                        . = ALIGN (0x4)
+                0x00000000                        __ram4_noinit__ = .
+ *(.ram4)
+ *(.ram4.*)
+                0x00000000                        . = ALIGN (0x4)
+                0x00000000                        __ram4_free__ = .
+
+.ram5_init      0x00000000        0x0 load address 0x000016f8
+                0x000016f8                        __ram5_init_text__ = LOADADDR (.ram5_init)
+                0x00000000                        __ram5_init__ = .
+ *(.ram5_init)
+ *(.ram5_init.*)
+                0x00000000                        . = ALIGN (0x4)
+
+.ram5           0x00000000        0x0 load address 0x000016f8
+                0x00000000                        __ram5_clear__ = .
+ *(.ram5_clear)
+ *(.ram5_clear.*)
+                0x00000000                        . = ALIGN (0x4)
+                0x00000000                        __ram5_noinit__ = .
+ *(.ram5)
+ *(.ram5.*)
+                0x00000000                        . = ALIGN (0x4)
+                0x00000000                        __ram5_free__ = .
+
+.ram6_init      0x00000000        0x0 load address 0x000016f8
+                0x000016f8                        __ram6_init_text__ = LOADADDR (.ram6_init)
+                0x00000000                        __ram6_init__ = .
+ *(.ram6_init)
+ *(.ram6_init.*)
+                0x00000000                        . = ALIGN (0x4)
+
+.ram6           0x00000000        0x0 load address 0x000016f8
+                0x00000000                        __ram6_clear__ = .
+ *(.ram6_clear)
+ *(.ram6_clear.*)
+                0x00000000                        . = ALIGN (0x4)
+                0x00000000                        __ram6_noinit__ = .
+ *(.ram6)
+ *(.ram6.*)
+                0x00000000                        . = ALIGN (0x4)
+                0x00000000                        __ram6_free__ = .
+
+.ram7_init      0x00000000        0x0 load address 0x000016f8
+                0x000016f8                        __ram7_init_text__ = LOADADDR (.ram7_init)
+                0x00000000                        __ram7_init__ = .
+ *(.ram7_init)
+ *(.ram7_init.*)
+                0x00000000                        . = ALIGN (0x4)
+
+.ram7           0x00000000        0x0 load address 0x000016f8
+                0x00000000                        __ram7_clear__ = .
+ *(.ram7_clear)
+ *(.ram7_clear.*)
+                0x00000000                        . = ALIGN (0x4)
+                0x00000000                        __ram7_noinit__ = .
+ *(.ram7)
+ *(.ram7.*)
+                0x00000000                        . = ALIGN (0x4)
+                0x00000000                        __ram7_free__ = .
+
+.flash0         0x000016f8        0x0
+                0x000016f8                        __flash0_init__ = .
+ *(.flash0_init)
+ *(.flash0_init.*)
+                0x000016f8                        __flash0_free__ = .
+
+.flash1         0x00000000        0x0
+                0x00000000                        __flash1_init__ = .
+ *(.flash1_init)
+ *(.flash1_init.*)
+                0x00000000                        __flash1_free__ = .
+
+.flash2         0x00000000        0x0
+                0x00000000                        __flash2_init__ = .
+ *(.flash2_init)
+ *(.flash2_init.*)
+                0x00000000                        __flash2_free__ = .
+
+.flash3         0x00000000        0x0
+                0x00000000                        __flash3_init__ = .
+ *(.flash3_init)
+ *(.flash3_init.*)
+                0x00000000                        __flash3_free__ = .
+
+.flash4         0x00000000        0x0
+                0x00000000                        __flash4_init__ = .
+ *(.flash4_init)
+ *(.flash4_init.*)
+                0x00000000                        __flash4_free__ = .
+
+.flash5         0x00000000        0x0
+                0x00000000                        __flash5_init__ = .
+ *(.flash5_init)
+ *(.flash5_init.*)
+                0x00000000                        __flash5_free__ = .
+
+.flash6         0x00000000        0x0
+                0x00000000                        __flash6_init__ = .
+ *(.flash6_init)
+ *(.flash6_init.*)
+                0x00000000                        __flash6_free__ = .
+
+.flash7         0x00000000        0x0
+                0x00000000                        __flash7_init__ = .
+ *(.flash7_init)
+ *(.flash7_init.*)
+                0x00000000                        __flash7_free__ = .
+
+.heap           0x20000bd8     0x1428
+                0x20000bd8                        . = ALIGN (0x8)
+                0x20000bd8                        __heap_base__ = .
+                0x20002000                        . = (ORIGIN (HEAP_RAM) + LENGTH (HEAP_RAM))
+ *fill*         0x20000bd8     0x1428 
+                0x20002000                        __heap_end__ = .
+                0x00000400                        __process_stack_size__ = 0x400
+                0x00000400                        __main_stack_size__ = 0x400
+START GROUP
+LOAD d:/qmk_msys/mingw64/bin/../lib/gcc/arm-none-eabi/12.2.0/thumb/v7-m/nofp\libgcc.a
+LOAD d:/qmk_msys/mingw64/bin/../lib/gcc/arm-none-eabi/12.2.0/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a
+END GROUP
+OUTPUT(build/usbdfu.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2f
+ .ARM.attributes
+                0x00000000       0x21 ./build/obj/crt0_v7m.o
+ .ARM.attributes
+                0x00000021       0x21 ./build/obj/vectors.o
+ .ARM.attributes
+                0x00000042       0x21 ./build/obj/chcoreasm.o
+ .ARM.attributes
+                0x00000063       0x2b C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+ .ARM.attributes
+                0x0000008e       0x2d d:/qmk_msys/mingw64/bin/../lib/gcc/arm-none-eabi/12.2.0/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-memset.o)
+
+.comment        0x00000000       0x12
+ .comment       0x00000000       0x12 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012       0x13 d:/qmk_msys/mingw64/bin/../lib/gcc/arm-none-eabi/12.2.0/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-memset.o)
+
+.debug_info     0x00000000      0x135
+ .debug_info    0x00000000      0x135 d:/qmk_msys/mingw64/bin/../lib/gcc/arm-none-eabi/12.2.0/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-memset.o)
+
+.debug_abbrev   0x00000000       0xb7
+ .debug_abbrev  0x00000000       0xb7 d:/qmk_msys/mingw64/bin/../lib/gcc/arm-none-eabi/12.2.0/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-memset.o)
+
+.debug_loclists
+                0x00000000      0x1cb
+ .debug_loclists
+                0x00000000      0x1cb d:/qmk_msys/mingw64/bin/../lib/gcc/arm-none-eabi/12.2.0/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-memset.o)
+
+.debug_aranges  0x00000000       0x20
+ .debug_aranges
+                0x00000000       0x20 d:/qmk_msys/mingw64/bin/../lib/gcc/arm-none-eabi/12.2.0/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-memset.o)
+
+.debug_line     0x00000000      0x1cd
+ .debug_line    0x00000000      0x1cd d:/qmk_msys/mingw64/bin/../lib/gcc/arm-none-eabi/12.2.0/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-memset.o)
+
+.debug_str      0x00000000      0x155
+ .debug_str     0x00000000      0x155 d:/qmk_msys/mingw64/bin/../lib/gcc/arm-none-eabi/12.2.0/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-memset.o)
+                                0x18e (size before relaxing)
+
+.debug_frame    0x00000000       0x2c
+ .debug_frame   0x00000000       0x2c d:/qmk_msys/mingw64/bin/../lib/gcc/arm-none-eabi/12.2.0/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-memset.o)
+
+Cross Reference Table
+
+Symbol                                            File
+BusFault_Handler                                  ./build/obj/vectors.o
+DebugMon_Handler                                  ./build/obj/vectors.o
+HardFault_Handler                                 ./build/obj/vectors.o
+MemManage_Handler                                 ./build/obj/vectors.o
+NMI_Handler                                       ./build/obj/vectors.o
+PendSV_Handler                                    ./build/obj/vectors.o
+Reset_Handler                                     ./build/obj/vectors.o
+SVC_Handler                                       C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/chcore.o (symbol from plugin)
+                                                  ./build/obj/vectors.o
+SecureFault_Handler                               ./build/obj/vectors.o
+SysTick_Handler                                   C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/hal_st_lld.o (symbol from plugin)
+                                                  ./build/obj/vectors.o
+USBD1                                             ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/main.o (symbol from plugin)
+UsageFault_Handler                                ./build/obj/vectors.o
+Vector100                                         ./build/obj/vectors.o
+Vector104                                         ./build/obj/vectors.o
+Vector108                                         ./build/obj/vectors.o
+Vector10C                                         ./build/obj/vectors.o
+Vector110                                         ./build/obj/vectors.o
+Vector114                                         C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/vectors.o
+Vector118                                         ./build/obj/vectors.o
+Vector11C                                         ./build/obj/vectors.o
+Vector120                                         ./build/obj/vectors.o
+Vector124                                         ./build/obj/vectors.o
+Vector128                                         ./build/obj/vectors.o
+Vector12C                                         ./build/obj/vectors.o
+Vector130                                         ./build/obj/vectors.o
+Vector134                                         ./build/obj/vectors.o
+Vector138                                         ./build/obj/vectors.o
+Vector13C                                         ./build/obj/vectors.o
+Vector140                                         ./build/obj/vectors.o
+Vector144                                         ./build/obj/vectors.o
+Vector148                                         ./build/obj/vectors.o
+Vector14C                                         ./build/obj/vectors.o
+Vector150                                         ./build/obj/vectors.o
+Vector154                                         ./build/obj/vectors.o
+Vector158                                         ./build/obj/vectors.o
+Vector15C                                         ./build/obj/vectors.o
+Vector20                                          ./build/obj/vectors.o
+Vector24                                          ./build/obj/vectors.o
+Vector28                                          ./build/obj/vectors.o
+Vector34                                          ./build/obj/vectors.o
+Vector40                                          ./build/obj/vectors.o
+Vector44                                          ./build/obj/vectors.o
+Vector48                                          ./build/obj/vectors.o
+Vector4C                                          ./build/obj/vectors.o
+Vector50                                          ./build/obj/vectors.o
+Vector54                                          ./build/obj/vectors.o
+Vector58                                          ./build/obj/vectors.o
+Vector5C                                          ./build/obj/vectors.o
+Vector60                                          ./build/obj/vectors.o
+Vector64                                          ./build/obj/vectors.o
+Vector68                                          ./build/obj/vectors.o
+Vector6C                                          ./build/obj/vectors.o
+Vector70                                          ./build/obj/vectors.o
+Vector74                                          ./build/obj/vectors.o
+Vector78                                          ./build/obj/vectors.o
+Vector7C                                          ./build/obj/vectors.o
+Vector80                                          ./build/obj/vectors.o
+Vector84                                          ./build/obj/vectors.o
+Vector88                                          ./build/obj/vectors.o
+Vector8C                                          ./build/obj/vectors.o
+Vector90                                          ./build/obj/vectors.o
+Vector94                                          ./build/obj/vectors.o
+Vector98                                          ./build/obj/vectors.o
+Vector9C                                          ./build/obj/vectors.o
+VectorA0                                          ./build/obj/vectors.o
+VectorA4                                          ./build/obj/vectors.o
+VectorA8                                          ./build/obj/vectors.o
+VectorAC                                          ./build/obj/vectors.o
+VectorB0                                          ./build/obj/vectors.o
+VectorB4                                          ./build/obj/vectors.o
+VectorB8                                          ./build/obj/vectors.o
+VectorBC                                          ./build/obj/vectors.o
+VectorC0                                          ./build/obj/vectors.o
+VectorC4                                          ./build/obj/vectors.o
+VectorC8                                          ./build/obj/vectors.o
+VectorCC                                          ./build/obj/vectors.o
+VectorD0                                          ./build/obj/vectors.o
+VectorD4                                          ./build/obj/vectors.o
+VectorD8                                          ./build/obj/vectors.o
+VectorDC                                          ./build/obj/vectors.o
+VectorE0                                          ./build/obj/vectors.o
+VectorE4                                          ./build/obj/vectors.o
+VectorE8                                          ./build/obj/vectors.o
+VectorEC                                          ./build/obj/vectors.o
+VectorF0                                          ./build/obj/vectors.o
+VectorF4                                          ./build/obj/vectors.o
+VectorF8                                          ./build/obj/vectors.o
+VectorFC                                          ./build/obj/vectors.o
+__bss_base__                                      ./build/obj/crt0_v7m.o
+__bss_end__                                       ./build/obj/crt0_v7m.o
+__ch_delegate_fn0                                 ./build/obj/chdelegates.o (symbol from plugin)
+__ch_delegate_fn1                                 ./build/obj/chdelegates.o (symbol from plugin)
+__ch_delegate_fn2                                 ./build/obj/chdelegates.o (symbol from plugin)
+__ch_delegate_fn3                                 ./build/obj/chdelegates.o (symbol from plugin)
+__ch_delegate_fn4                                 ./build/obj/chdelegates.o (symbol from plugin)
+__ch_mem_executable_areas                         ./build/obj/chmemchecks.o (symbol from plugin)
+__ch_mem_readable_areas                           ./build/obj/chmemchecks.o (symbol from plugin)
+__ch_mem_writable_areas                           ./build/obj/chmemchecks.o (symbol from plugin)
+__core_init                                       ./build/obj/chmemcore.o (symbol from plugin)
+                                                  ./build/obj/chsys.o (symbol from plugin)
+__cpu_init                                        C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+                                                  ./build/obj/crt0_v7m.o
+__data_base__                                     ./build/obj/crt0_v7m.o
+__data_end__                                      ./build/obj/crt0_v7m.o
+__default_exit                                    C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+                                                  ./build/obj/crt0_v7m.o
+__early_init                                      C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+                                                  ./build/obj/crt0_v7m.o
+__factory_init                                    ./build/obj/chfactory.o (symbol from plugin)
+                                                  ./build/obj/chsys.o (symbol from plugin)
+__fini_array_base__                               ./build/obj/crt0_v7m.o
+__fini_array_end__                                ./build/obj/crt0_v7m.o
+__heap_base__                                     C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/chmemcore.o (symbol from plugin)
+__heap_end__                                      C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/chmemcore.o (symbol from plugin)
+__heap_init                                       ./build/obj/chmemheaps.o (symbol from plugin)
+                                                  ./build/obj/chsys.o (symbol from plugin)
+__init_array_base__                               ./build/obj/crt0_v7m.o
+__init_array_end__                                ./build/obj/crt0_v7m.o
+__init_ram_areas                                  C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+                                                  ./build/obj/crt0_v7m.o
+__late_init                                       C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+                                                  ./build/obj/crt0_v7m.o
+__main_stack_base__                               ./build/obj/crt0_v7m.o
+__main_stack_end__                                ./build/obj/vectors.o
+                                                  ./build/obj/crt0_v7m.o
+__main_thread_stack_base__                        C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/chsys.o (symbol from plugin)
+__main_thread_stack_end__                         C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/chsys.o (symbol from plugin)
+__port_exit_from_isr                              ./build/obj/chcoreasm.o
+                                                  C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/chcore.o (symbol from plugin)
+__port_irq_epilogue                               ./build/obj/chcore.o (symbol from plugin)
+                                                  ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_st_lld.o (symbol from plugin)
+__port_switch                                     ./build/obj/chcoreasm.o
+                                                  C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/chschd.o (symbol from plugin)
+__port_switch_from_isr                            ./build/obj/chcoreasm.o
+                                                  C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/chcore.o (symbol from plugin)
+__port_thread_start                               ./build/obj/chcoreasm.o
+                                                  C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/chthreads.o (symbol from plugin)
+__process_stack_base__                            ./build/obj/crt0_v7m.o
+__process_stack_end__                             ./build/obj/crt0_v7m.o
+__ram0_clear__                                    C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram0_init__                                     C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram0_init_text__                                C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram0_noinit__                                   C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram1_clear__                                    C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram1_init__                                     C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram1_init_text__                                C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram1_noinit__                                   C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram2_clear__                                    C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram2_init__                                     C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram2_init_text__                                C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram2_noinit__                                   C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram3_clear__                                    C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram3_init__                                     C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram3_init_text__                                C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram3_noinit__                                   C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram4_clear__                                    C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram4_init__                                     C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram4_init_text__                                C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram4_noinit__                                   C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram5_clear__                                    C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram5_init__                                     C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram5_init_text__                                C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram5_noinit__                                   C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram6_clear__                                    C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram6_init__                                     C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram6_init_text__                                C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram6_noinit__                                   C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram7_clear__                                    C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram7_init__                                     C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram7_init_text__                                C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__ram7_noinit__                                   C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/crt1.o (symbol from plugin)
+__textdata_base__                                 ./build/obj/crt0_v7m.o
+__thd_object_init                                 ./build/obj/chthreads.o (symbol from plugin)
+                                                  ./build/obj/chinstances.o (symbol from plugin)
+_crt0_entry                                       ./build/obj/crt0_v7m.o
+                                                  ./build/obj/vectors.o
+_pal_lld_init                                     ./build/obj/hal_pal_lld.o (symbol from plugin)
+                                                  ./build/obj/hal.o (symbol from plugin)
+_pal_lld_setgroupmode                             ./build/obj/hal_pal_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_pal.o (symbol from plugin)
+_unhandled_exception                              ./build/obj/vectors.o
+_usb_ep0in                                        ./build/obj/hal_usb.o (symbol from plugin)
+                                                  ./build/obj/hal_usb_lld.o (symbol from plugin)
+_usb_ep0out                                       ./build/obj/hal_usb.o (symbol from plugin)
+                                                  ./build/obj/hal_usb_lld.o (symbol from plugin)
+_usb_ep0setup                                     ./build/obj/hal_usb.o (symbol from plugin)
+                                                  ./build/obj/hal_usb_lld.o (symbol from plugin)
+_usb_reset                                        ./build/obj/hal_usb.o (symbol from plugin)
+                                                  ./build/obj/hal_usb_lld.o (symbol from plugin)
+_usb_suspend                                      ./build/obj/hal_usb.o (symbol from plugin)
+                                                  ./build/obj/hal_usb_lld.o (symbol from plugin)
+_usb_wakeup                                       ./build/obj/hal_usb.o (symbol from plugin)
+                                                  ./build/obj/hal_usb_lld.o (symbol from plugin)
+_vectors                                          ./build/obj/vectors.o
+                                                  ./build/obj/crt0_v7m.o
+boardInit                                         ./build/obj/board.o (symbol from plugin)
+                                                  ./build/obj/hal.o (symbol from plugin)
+ch0                                               ./build/obj/chsys.o (symbol from plugin)
+                                                  ./build/obj/chmsg.o (symbol from plugin)
+                                                  ./build/obj/chevents.o (symbol from plugin)
+                                                  ./build/obj/chcond.o (symbol from plugin)
+                                                  ./build/obj/chmtx.o (symbol from plugin)
+                                                  ./build/obj/chsem.o (symbol from plugin)
+                                                  ./build/obj/chregistry.o (symbol from plugin)
+                                                  ./build/obj/chthreads.o (symbol from plugin)
+                                                  ./build/obj/chschd.o (symbol from plugin)
+                                                  ./build/obj/chvt.o (symbol from plugin)
+                                                  ./build/obj/chrfcu.o (symbol from plugin)
+chCacheGetObject                                  ./build/obj/chobjcaches.o (symbol from plugin)
+chCacheObjectInit                                 ./build/obj/chobjcaches.o (symbol from plugin)
+chCacheReadObject                                 ./build/obj/chobjcaches.o (symbol from plugin)
+chCacheReleaseObjectI                             ./build/obj/chobjcaches.o (symbol from plugin)
+chCacheWriteObject                                ./build/obj/chobjcaches.o (symbol from plugin)
+chCondBroadcast                                   ./build/obj/chcond.o (symbol from plugin)
+chCondBroadcastI                                  ./build/obj/chcond.o (symbol from plugin)
+chCondObjectDispose                               ./build/obj/chcond.o (symbol from plugin)
+chCondObjectInit                                  ./build/obj/chcond.o (symbol from plugin)
+chCondSignal                                      ./build/obj/chcond.o (symbol from plugin)
+chCondSignalI                                     ./build/obj/chcond.o (symbol from plugin)
+chCondWait                                        ./build/obj/chcond.o (symbol from plugin)
+chCondWaitS                                       ./build/obj/chcond.o (symbol from plugin)
+chCondWaitTimeout                                 ./build/obj/chcond.o (symbol from plugin)
+chCondWaitTimeoutS                                ./build/obj/chcond.o (symbol from plugin)
+chCoreAllocFromBase                               ./build/obj/chmemcore.o (symbol from plugin)
+chCoreAllocFromBaseI                              ./build/obj/chmemcore.o (symbol from plugin)
+chCoreAllocFromTop                                ./build/obj/chmemcore.o (symbol from plugin)
+                                                  ./build/obj/chmemheaps.o (symbol from plugin)
+chCoreAllocFromTopI                               ./build/obj/chmemcore.o (symbol from plugin)
+                                                  ./build/obj/chfactory.o (symbol from plugin)
+chCoreGetStatusX                                  ./build/obj/chmemcore.o (symbol from plugin)
+                                                  ./build/obj/chmemheaps.o (symbol from plugin)
+chDelegateCallVeneer                              ./build/obj/chdelegates.o (symbol from plugin)
+chDelegateDispatch                                ./build/obj/chdelegates.o (symbol from plugin)
+chDelegateDispatchTimeout                         ./build/obj/chdelegates.o (symbol from plugin)
+chEvtAddEvents                                    ./build/obj/chevents.o (symbol from plugin)
+chEvtBroadcastFlags                               ./build/obj/chevents.o (symbol from plugin)
+chEvtBroadcastFlagsI                              ./build/obj/chevents.o (symbol from plugin)
+chEvtDispatch                                     ./build/obj/chevents.o (symbol from plugin)
+chEvtGetAndClearEvents                            ./build/obj/chevents.o (symbol from plugin)
+chEvtGetAndClearEventsI                           ./build/obj/chevents.o (symbol from plugin)
+chEvtGetAndClearFlags                             ./build/obj/chevents.o (symbol from plugin)
+chEvtGetAndClearFlagsI                            ./build/obj/chevents.o (symbol from plugin)
+chEvtObjectDispose                                ./build/obj/chevents.o (symbol from plugin)
+chEvtObjectInit                                   ./build/obj/chevents.o (symbol from plugin)
+chEvtRegisterMaskWithFlags                        ./build/obj/chevents.o (symbol from plugin)
+chEvtRegisterMaskWithFlagsI                       ./build/obj/chevents.o (symbol from plugin)
+chEvtSignal                                       ./build/obj/chevents.o (symbol from plugin)
+chEvtSignalI                                      ./build/obj/chevents.o (symbol from plugin)
+chEvtUnregister                                   ./build/obj/chevents.o (symbol from plugin)
+chEvtWaitAll                                      ./build/obj/chevents.o (symbol from plugin)
+chEvtWaitAllTimeout                               ./build/obj/chevents.o (symbol from plugin)
+chEvtWaitAny                                      ./build/obj/chevents.o (symbol from plugin)
+chEvtWaitAnyTimeout                               ./build/obj/chevents.o (symbol from plugin)
+chEvtWaitOne                                      ./build/obj/chevents.o (symbol from plugin)
+chEvtWaitOneTimeout                               ./build/obj/chevents.o (symbol from plugin)
+chFactoryCreateBuffer                             ./build/obj/chfactory.o (symbol from plugin)
+chFactoryCreateMailbox                            ./build/obj/chfactory.o (symbol from plugin)
+chFactoryCreateObjectsFIFO                        ./build/obj/chfactory.o (symbol from plugin)
+chFactoryCreatePipe                               ./build/obj/chfactory.o (symbol from plugin)
+chFactoryCreateSemaphore                          ./build/obj/chfactory.o (symbol from plugin)
+chFactoryFindBuffer                               ./build/obj/chfactory.o (symbol from plugin)
+chFactoryFindMailbox                              ./build/obj/chfactory.o (symbol from plugin)
+chFactoryFindObject                               ./build/obj/chfactory.o (symbol from plugin)
+chFactoryFindObjectByPointer                      ./build/obj/chfactory.o (symbol from plugin)
+chFactoryFindObjectsFIFO                          ./build/obj/chfactory.o (symbol from plugin)
+chFactoryFindPipe                                 ./build/obj/chfactory.o (symbol from plugin)
+chFactoryFindSemaphore                            ./build/obj/chfactory.o (symbol from plugin)
+chFactoryRegisterObject                           ./build/obj/chfactory.o (symbol from plugin)
+chFactoryReleaseBuffer                            ./build/obj/chfactory.o (symbol from plugin)
+chFactoryReleaseMailbox                           ./build/obj/chfactory.o (symbol from plugin)
+chFactoryReleaseObject                            ./build/obj/chfactory.o (symbol from plugin)
+chFactoryReleaseObjectsFIFO                       ./build/obj/chfactory.o (symbol from plugin)
+chFactoryReleasePipe                              ./build/obj/chfactory.o (symbol from plugin)
+chFactoryReleaseSemaphore                         ./build/obj/chfactory.o (symbol from plugin)
+chGuardedPoolAllocTimeout                         ./build/obj/chmempools.o (symbol from plugin)
+chGuardedPoolAllocTimeoutS                        ./build/obj/chmempools.o (symbol from plugin)
+chGuardedPoolFree                                 ./build/obj/chmempools.o (symbol from plugin)
+chGuardedPoolLoadArray                            ./build/obj/chmempools.o (symbol from plugin)
+                                                  ./build/obj/chfactory.o (symbol from plugin)
+chGuardedPoolObjectInitAligned                    ./build/obj/chmempools.o (symbol from plugin)
+                                                  ./build/obj/chfactory.o (symbol from plugin)
+chHeapAllocAligned                                ./build/obj/chmemheaps.o (symbol from plugin)
+                                                  ./build/obj/chfactory.o (symbol from plugin)
+                                                  ./build/obj/chdynamic.o (symbol from plugin)
+chHeapFree                                        ./build/obj/chmemheaps.o (symbol from plugin)
+                                                  ./build/obj/chfactory.o (symbol from plugin)
+                                                  ./build/obj/chthreads.o (symbol from plugin)
+chHeapIntegrityCheck                              ./build/obj/chmemheaps.o (symbol from plugin)
+chHeapObjectInit                                  ./build/obj/chmemheaps.o (symbol from plugin)
+chHeapStatus                                      ./build/obj/chmemheaps.o (symbol from plugin)
+chInstanceObjectInit                              ./build/obj/chinstances.o (symbol from plugin)
+                                                  ./build/obj/chsys.o (symbol from plugin)
+chMBFetchI                                        ./build/obj/chmboxes.o (symbol from plugin)
+chMBFetchTimeout                                  ./build/obj/chmboxes.o (symbol from plugin)
+chMBFetchTimeoutS                                 ./build/obj/chmboxes.o (symbol from plugin)
+chMBObjectInit                                    ./build/obj/chmboxes.o (symbol from plugin)
+                                                  ./build/obj/chfactory.o (symbol from plugin)
+chMBPostAheadI                                    ./build/obj/chmboxes.o (symbol from plugin)
+chMBPostAheadTimeout                              ./build/obj/chmboxes.o (symbol from plugin)
+chMBPostAheadTimeoutS                             ./build/obj/chmboxes.o (symbol from plugin)
+chMBPostI                                         ./build/obj/chmboxes.o (symbol from plugin)
+chMBPostTimeout                                   ./build/obj/chmboxes.o (symbol from plugin)
+chMBPostTimeoutS                                  ./build/obj/chmboxes.o (symbol from plugin)
+chMBReset                                         ./build/obj/chmboxes.o (symbol from plugin)
+chMBResetI                                        ./build/obj/chmboxes.o (symbol from plugin)
+chMemIsAddressExecutableX                         ./build/obj/chmemchecks.o (symbol from plugin)
+                                                  ./build/obj/chmemheaps.o (symbol from plugin)
+chMemIsPointersArrayWithinX                       ./build/obj/chmemchecks.o (symbol from plugin)
+chMemIsSpaceContainedX                            ./build/obj/chmemchecks.o (symbol from plugin)
+chMemIsSpaceReadableX                             ./build/obj/chmemchecks.o (symbol from plugin)
+chMemIsSpaceWritableX                             ./build/obj/chmemchecks.o (symbol from plugin)
+chMemIsStringWithinX                              ./build/obj/chmemchecks.o (symbol from plugin)
+chMsgPollS                                        ./build/obj/chmsg.o (symbol from plugin)
+chMsgRelease                                      ./build/obj/chmsg.o (symbol from plugin)
+                                                  ./build/obj/chdelegates.o (symbol from plugin)
+chMsgSend                                         ./build/obj/chmsg.o (symbol from plugin)
+                                                  ./build/obj/chdelegates.o (symbol from plugin)
+chMsgWaitS                                        ./build/obj/chmsg.o (symbol from plugin)
+                                                  ./build/obj/chdelegates.o (symbol from plugin)
+chMsgWaitTimeoutS                                 ./build/obj/chmsg.o (symbol from plugin)
+                                                  ./build/obj/chdelegates.o (symbol from plugin)
+chMtxLock                                         ./build/obj/chmtx.o (symbol from plugin)
+                                                  ./build/obj/chfactory.o (symbol from plugin)
+                                                  ./build/obj/chpipes.o (symbol from plugin)
+                                                  ./build/obj/chmemheaps.o (symbol from plugin)
+chMtxLockS                                        ./build/obj/chmtx.o (symbol from plugin)
+                                                  ./build/obj/chcond.o (symbol from plugin)
+chMtxObjectDispose                                ./build/obj/chmtx.o (symbol from plugin)
+chMtxObjectInit                                   ./build/obj/chmtx.o (symbol from plugin)
+                                                  ./build/obj/chfactory.o (symbol from plugin)
+                                                  ./build/obj/chpipes.o (symbol from plugin)
+                                                  ./build/obj/chmemheaps.o (symbol from plugin)
+chMtxTryLock                                      ./build/obj/chmtx.o (symbol from plugin)
+chMtxTryLockS                                     ./build/obj/chmtx.o (symbol from plugin)
+chMtxUnlock                                       ./build/obj/chmtx.o (symbol from plugin)
+                                                  ./build/obj/chfactory.o (symbol from plugin)
+                                                  ./build/obj/chpipes.o (symbol from plugin)
+                                                  ./build/obj/chmemheaps.o (symbol from plugin)
+chMtxUnlockAll                                    ./build/obj/chmtx.o (symbol from plugin)
+chMtxUnlockAllS                                   ./build/obj/chmtx.o (symbol from plugin)
+chMtxUnlockS                                      ./build/obj/chmtx.o (symbol from plugin)
+                                                  ./build/obj/chcond.o (symbol from plugin)
+chPipeObjectInit                                  ./build/obj/chpipes.o (symbol from plugin)
+                                                  ./build/obj/chfactory.o (symbol from plugin)
+chPipeReadTimeout                                 ./build/obj/chpipes.o (symbol from plugin)
+chPipeReset                                       ./build/obj/chpipes.o (symbol from plugin)
+chPipeWriteTimeout                                ./build/obj/chpipes.o (symbol from plugin)
+chPoolAlloc                                       ./build/obj/chmempools.o (symbol from plugin)
+                                                  ./build/obj/chfactory.o (symbol from plugin)
+                                                  ./build/obj/chdynamic.o (symbol from plugin)
+chPoolAllocI                                      ./build/obj/chmempools.o (symbol from plugin)
+chPoolFree                                        ./build/obj/chmempools.o (symbol from plugin)
+                                                  ./build/obj/chfactory.o (symbol from plugin)
+                                                  ./build/obj/chthreads.o (symbol from plugin)
+chPoolFreeI                                       ./build/obj/chmempools.o (symbol from plugin)
+chPoolLoadArray                                   ./build/obj/chmempools.o (symbol from plugin)
+chPoolObjectInitAligned                           ./build/obj/chmempools.o (symbol from plugin)
+                                                  ./build/obj/chfactory.o (symbol from plugin)
+chRFCUCollectFaultsI                              ./build/obj/chrfcu.o (symbol from plugin)
+chRFCUGetAndClearFaultsI                          ./build/obj/chrfcu.o (symbol from plugin)
+chRegFindThreadByName                             ./build/obj/chregistry.o (symbol from plugin)
+chRegFindThreadByPointer                          ./build/obj/chregistry.o (symbol from plugin)
+chRegFindThreadByWorkingArea                      ./build/obj/chregistry.o (symbol from plugin)
+chRegFirstThread                                  ./build/obj/chregistry.o (symbol from plugin)
+chRegNextThread                                   ./build/obj/chregistry.o (symbol from plugin)
+chSchDoPreemption                                 C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/chschd.o (symbol from plugin)
+                                                  ./build/obj/chcoreasm.o
+chSchDoYieldS                                     ./build/obj/chschd.o (symbol from plugin)
+                                                  ./build/obj/chthreads.o (symbol from plugin)
+chSchGoSleepS                                     ./build/obj/chschd.o (symbol from plugin)
+                                                  ./build/obj/chmsg.o (symbol from plugin)
+                                                  ./build/obj/chevents.o (symbol from plugin)
+                                                  ./build/obj/chcond.o (symbol from plugin)
+                                                  ./build/obj/chmtx.o (symbol from plugin)
+                                                  ./build/obj/chsem.o (symbol from plugin)
+                                                  ./build/obj/chthreads.o (symbol from plugin)
+chSchGoSleepTimeoutS                              ./build/obj/chschd.o (symbol from plugin)
+                                                  ./build/obj/chmsg.o (symbol from plugin)
+                                                  ./build/obj/chevents.o (symbol from plugin)
+                                                  ./build/obj/chcond.o (symbol from plugin)
+                                                  ./build/obj/chsem.o (symbol from plugin)
+                                                  ./build/obj/chthreads.o (symbol from plugin)
+chSchIsPreemptionRequired                         ./build/obj/chschd.o (symbol from plugin)
+                                                  ./build/obj/chcore.o (symbol from plugin)
+chSchPreemption                                   ./build/obj/chschd.o (symbol from plugin)
+chSchReadyI                                       ./build/obj/chschd.o (symbol from plugin)
+                                                  ./build/obj/chmsg.o (symbol from plugin)
+                                                  ./build/obj/chevents.o (symbol from plugin)
+                                                  ./build/obj/chcond.o (symbol from plugin)
+                                                  ./build/obj/chmtx.o (symbol from plugin)
+                                                  ./build/obj/chsem.o (symbol from plugin)
+                                                  ./build/obj/chthreads.o (symbol from plugin)
+chSchRescheduleS                                  ./build/obj/chschd.o (symbol from plugin)
+                                                  ./build/obj/chpipes.o (symbol from plugin)
+                                                  ./build/obj/chmempools.o (symbol from plugin)
+                                                  ./build/obj/chmboxes.o (symbol from plugin)
+                                                  ./build/obj/chevents.o (symbol from plugin)
+                                                  ./build/obj/chcond.o (symbol from plugin)
+                                                  ./build/obj/chmtx.o (symbol from plugin)
+                                                  ./build/obj/chsem.o (symbol from plugin)
+                                                  ./build/obj/chthreads.o (symbol from plugin)
+                                                  ./build/obj/chsys.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+chSchSelectFirst                                  ./build/obj/chschd.o (symbol from plugin)
+chSchWakeupS                                      ./build/obj/chschd.o (symbol from plugin)
+                                                  ./build/obj/chdynamic.o (symbol from plugin)
+                                                  ./build/obj/chmsg.o (symbol from plugin)
+                                                  ./build/obj/chcond.o (symbol from plugin)
+                                                  ./build/obj/chsem.o (symbol from plugin)
+                                                  ./build/obj/chthreads.o (symbol from plugin)
+chSemAddCounterI                                  ./build/obj/chsem.o (symbol from plugin)
+chSemObjectDispose                                ./build/obj/chsem.o (symbol from plugin)
+chSemObjectInit                                   ./build/obj/chsem.o (symbol from plugin)
+                                                  ./build/obj/chfactory.o (symbol from plugin)
+                                                  ./build/obj/chobjcaches.o (symbol from plugin)
+                                                  ./build/obj/chmempools.o (symbol from plugin)
+chSemResetWithMessage                             ./build/obj/chsem.o (symbol from plugin)
+chSemResetWithMessageI                            ./build/obj/chsem.o (symbol from plugin)
+chSemSignal                                       ./build/obj/chsem.o (symbol from plugin)
+chSemSignalI                                      ./build/obj/chsem.o (symbol from plugin)
+                                                  ./build/obj/chobjcaches.o (symbol from plugin)
+                                                  ./build/obj/chmempools.o (symbol from plugin)
+chSemSignalWait                                   ./build/obj/chsem.o (symbol from plugin)
+chSemWait                                         ./build/obj/chsem.o (symbol from plugin)
+chSemWaitS                                        ./build/obj/chsem.o (symbol from plugin)
+                                                  ./build/obj/chobjcaches.o (symbol from plugin)
+chSemWaitTimeout                                  ./build/obj/chsem.o (symbol from plugin)
+chSemWaitTimeoutS                                 ./build/obj/chsem.o (symbol from plugin)
+                                                  ./build/obj/chmempools.o (symbol from plugin)
+chSysGetIdleThreadX                               ./build/obj/chsys.o (symbol from plugin)
+chSysGetStatusAndLockX                            ./build/obj/chsys.o (symbol from plugin)
+chSysHalt                                         ./build/obj/chsys.o (symbol from plugin)
+chSysInit                                         ./build/obj/chsys.o (symbol from plugin)
+                                                  ./build/obj/main.o (symbol from plugin)
+chSysIntegrityCheckI                              ./build/obj/chsys.o (symbol from plugin)
+chSysIsCounterWithinX                             ./build/obj/chsys.o (symbol from plugin)
+chSysPolledDelayX                                 ./build/obj/chsys.o (symbol from plugin)
+chSysRestoreStatusX                               ./build/obj/chsys.o (symbol from plugin)
+chSysTimerHandlerI                                ./build/obj/chsys.o (symbol from plugin)
+                                                  ./build/obj/hal_st_lld.o (symbol from plugin)
+chSysWaitSystemState                              ./build/obj/chsys.o (symbol from plugin)
+chThdAddRef                                       ./build/obj/chthreads.o (symbol from plugin)
+chThdCreate                                       ./build/obj/chthreads.o (symbol from plugin)
+chThdCreateFromHeap                               ./build/obj/chdynamic.o (symbol from plugin)
+chThdCreateFromMemoryPool                         ./build/obj/chdynamic.o (symbol from plugin)
+chThdCreateI                                      ./build/obj/chthreads.o (symbol from plugin)
+                                                  ./build/obj/chinstances.o (symbol from plugin)
+chThdCreateStatic                                 ./build/obj/chthreads.o (symbol from plugin)
+chThdCreateSuspended                              ./build/obj/chthreads.o (symbol from plugin)
+chThdCreateSuspendedI                             ./build/obj/chthreads.o (symbol from plugin)
+                                                  ./build/obj/chdynamic.o (symbol from plugin)
+chThdDequeueAllI                                  ./build/obj/chthreads.o (symbol from plugin)
+                                                  ./build/obj/chmboxes.o (symbol from plugin)
+                                                  ./build/obj/hal_queues.o (symbol from plugin)
+                                                  ./build/obj/hal_buffers.o (symbol from plugin)
+chThdDequeueNextI                                 ./build/obj/chthreads.o (symbol from plugin)
+                                                  ./build/obj/chmboxes.o (symbol from plugin)
+                                                  ./build/obj/hal_queues.o (symbol from plugin)
+                                                  ./build/obj/hal_buffers.o (symbol from plugin)
+chThdEnqueueTimeoutS                              ./build/obj/chthreads.o (symbol from plugin)
+                                                  ./build/obj/chmboxes.o (symbol from plugin)
+                                                  ./build/obj/hal_queues.o (symbol from plugin)
+                                                  ./build/obj/hal_buffers.o (symbol from plugin)
+chThdExit                                         C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/chthreads.o (symbol from plugin)
+                                                  ./build/obj/chcoreasm.o
+chThdExitS                                        ./build/obj/chthreads.o (symbol from plugin)
+chThdQueueObjectDispose                           ./build/obj/chthreads.o (symbol from plugin)
+chThdQueueObjectInit                              ./build/obj/chthreads.o (symbol from plugin)
+                                                  ./build/obj/chmboxes.o (symbol from plugin)
+                                                  ./build/obj/hal_queues.o (symbol from plugin)
+                                                  ./build/obj/hal_buffers.o (symbol from plugin)
+chThdRelease                                      ./build/obj/chthreads.o (symbol from plugin)
+                                                  ./build/obj/chregistry.o (symbol from plugin)
+chThdResume                                       ./build/obj/chthreads.o (symbol from plugin)
+                                                  ./build/obj/chpipes.o (symbol from plugin)
+chThdResumeI                                      ./build/obj/chthreads.o (symbol from plugin)
+                                                  ./build/obj/chpipes.o (symbol from plugin)
+                                                  ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+chThdResumeS                                      ./build/obj/chthreads.o (symbol from plugin)
+chThdSetPriority                                  ./build/obj/chthreads.o (symbol from plugin)
+chThdSleep                                        ./build/obj/chthreads.o (symbol from plugin)
+                                                  ./build/obj/main.o (symbol from plugin)
+                                                  ./build/obj/hal_flash.o (symbol from plugin)
+chThdSleepUntil                                   ./build/obj/chthreads.o (symbol from plugin)
+chThdSleepUntilWindowed                           ./build/obj/chthreads.o (symbol from plugin)
+chThdStart                                        ./build/obj/chthreads.o (symbol from plugin)
+chThdSuspendS                                     ./build/obj/chthreads.o (symbol from plugin)
+chThdSuspendTimeoutS                              ./build/obj/chthreads.o (symbol from plugin)
+                                                  ./build/obj/chpipes.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+chThdTerminate                                    ./build/obj/chthreads.o (symbol from plugin)
+chThdWait                                         ./build/obj/chthreads.o (symbol from plugin)
+chThdYield                                        ./build/obj/chthreads.o (symbol from plugin)
+chVTDoResetI                                      ./build/obj/chvt.o (symbol from plugin)
+                                                  ./build/obj/chschd.o (symbol from plugin)
+chVTDoSetContinuousI                              ./build/obj/chvt.o (symbol from plugin)
+chVTDoSetI                                        ./build/obj/chvt.o (symbol from plugin)
+                                                  ./build/obj/chschd.o (symbol from plugin)
+chVTDoTickI                                       ./build/obj/chvt.o (symbol from plugin)
+                                                  ./build/obj/chsys.o (symbol from plugin)
+chVTGetRemainingIntervalI                         ./build/obj/chvt.o (symbol from plugin)
+chVTObjectDispose                                 ./build/obj/chvt.o (symbol from plugin)
+chVTObjectInit                                    ./build/obj/chvt.o (symbol from plugin)
+ch_core0_cfg                                      ./build/obj/chsys.o (symbol from plugin)
+ch_debug                                          ./build/obj/chregistry.o (symbol from plugin)
+                                                  ./build/obj/chinstances.o (symbol from plugin)
+ch_factory                                        ./build/obj/chfactory.o (symbol from plugin)
+ch_memcore                                        ./build/obj/chmemcore.o (symbol from plugin)
+ch_system                                         ./build/obj/chsys.o (symbol from plugin)
+                                                  ./build/obj/chinstances.o (symbol from plugin)
+currentState                                      ./build/obj/usbdfu.o (symbol from plugin)
+currentStatus                                     ./build/obj/usbdfu.o (symbol from plugin)
+current_dfu_offset                                ./build/obj/usbdfu.o (symbol from plugin)
+dfu_download_size                                 ./build/obj/usbdfu.o (symbol from plugin)
+flashGetAddressOffset                             ./build/obj/hal_flash.o (symbol from plugin)
+flashGetOffsetAddress                             ./build/obj/hal_flash.o (symbol from plugin)
+flashGetOffsetSector                              ./build/obj/hal_flash.o (symbol from plugin)
+flashGetSectorOffset                              ./build/obj/hal_flash.o (symbol from plugin)
+flashGetSectorSize                                ./build/obj/hal_flash.o (symbol from plugin)
+flashWaitErase                                    ./build/obj/hal_flash.o (symbol from plugin)
+fw_buffer                                         ./build/obj/usbdfu.o (symbol from plugin)
+halInit                                           ./build/obj/hal.o (symbol from plugin)
+                                                  ./build/obj/main.o (symbol from plugin)
+hal_lld_init                                      ./build/obj/hal_lld.o (symbol from plugin)
+                                                  ./build/obj/hal.o (symbol from plugin)
+ht32_clock_init                                   ./build/obj/hal_lld.o (symbol from plugin)
+ibqGetEmptyBufferI                                ./build/obj/hal_buffers.o (symbol from plugin)
+ibqGetFullBufferTimeout                           ./build/obj/hal_buffers.o (symbol from plugin)
+ibqGetFullBufferTimeoutS                          ./build/obj/hal_buffers.o (symbol from plugin)
+ibqGetTimeout                                     ./build/obj/hal_buffers.o (symbol from plugin)
+ibqObjectInit                                     ./build/obj/hal_buffers.o (symbol from plugin)
+ibqPostFullBufferI                                ./build/obj/hal_buffers.o (symbol from plugin)
+ibqReadTimeout                                    ./build/obj/hal_buffers.o (symbol from plugin)
+ibqReleaseEmptyBuffer                             ./build/obj/hal_buffers.o (symbol from plugin)
+ibqReleaseEmptyBufferS                            ./build/obj/hal_buffers.o (symbol from plugin)
+ibqResetI                                         ./build/obj/hal_buffers.o (symbol from plugin)
+iqGetI                                            ./build/obj/hal_queues.o (symbol from plugin)
+iqGetTimeout                                      ./build/obj/hal_queues.o (symbol from plugin)
+iqObjectInit                                      ./build/obj/hal_queues.o (symbol from plugin)
+iqPutI                                            ./build/obj/hal_queues.o (symbol from plugin)
+iqReadI                                           ./build/obj/hal_queues.o (symbol from plugin)
+iqReadTimeout                                     ./build/obj/hal_queues.o (symbol from plugin)
+iqResetI                                          ./build/obj/hal_queues.o (symbol from plugin)
+main                                              C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+                                                  ./build/obj/main.o (symbol from plugin)
+                                                  ./build/obj/crt0_v7m.o
+memset                                            d:/qmk_msys/mingw64/bin/../lib/gcc/arm-none-eabi/12.2.0/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-memset.o)
+                                                  C:\Users\PUBLIC~1.LAP\AppData\Local\Temp\ccp6Sioa.ltrans0.ltrans.o
+nvicClearPending                                  ./build/obj/nvic.o (symbol from plugin)
+nvicDisableVector                                 ./build/obj/nvic.o (symbol from plugin)
+                                                  ./build/obj/hal_usb_lld.o (symbol from plugin)
+nvicEnableVector                                  ./build/obj/nvic.o (symbol from plugin)
+                                                  ./build/obj/hal_usb_lld.o (symbol from plugin)
+nvicInit                                          ./build/obj/nvic.o (symbol from plugin)
+nvicSetPending                                    ./build/obj/nvic.o (symbol from plugin)
+nvicSetSystemHandlerPriority                      ./build/obj/nvic.o (symbol from plugin)
+                                                  ./build/obj/hal_st_lld.o (symbol from plugin)
+obqFlush                                          ./build/obj/hal_buffers.o (symbol from plugin)
+obqGetEmptyBufferTimeout                          ./build/obj/hal_buffers.o (symbol from plugin)
+obqGetEmptyBufferTimeoutS                         ./build/obj/hal_buffers.o (symbol from plugin)
+obqGetFullBufferI                                 ./build/obj/hal_buffers.o (symbol from plugin)
+obqObjectInit                                     ./build/obj/hal_buffers.o (symbol from plugin)
+obqPostFullBuffer                                 ./build/obj/hal_buffers.o (symbol from plugin)
+obqPostFullBufferS                                ./build/obj/hal_buffers.o (symbol from plugin)
+obqPutTimeout                                     ./build/obj/hal_buffers.o (symbol from plugin)
+obqReleaseEmptyBufferI                            ./build/obj/hal_buffers.o (symbol from plugin)
+obqResetI                                         ./build/obj/hal_buffers.o (symbol from plugin)
+obqTryFlushI                                      ./build/obj/hal_buffers.o (symbol from plugin)
+obqWriteTimeout                                   ./build/obj/hal_buffers.o (symbol from plugin)
+oqGetI                                            ./build/obj/hal_queues.o (symbol from plugin)
+oqObjectInit                                      ./build/obj/hal_queues.o (symbol from plugin)
+oqPutI                                            ./build/obj/hal_queues.o (symbol from plugin)
+oqPutTimeout                                      ./build/obj/hal_queues.o (symbol from plugin)
+oqResetI                                          ./build/obj/hal_queues.o (symbol from plugin)
+oqWriteI                                          ./build/obj/hal_queues.o (symbol from plugin)
+oqWriteTimeout                                    ./build/obj/hal_queues.o (symbol from plugin)
+palReadBus                                        ./build/obj/hal_pal.o (symbol from plugin)
+palSetBusMode                                     ./build/obj/hal_pal.o (symbol from plugin)
+palWriteBus                                       ./build/obj/hal_pal.o (symbol from plugin)
+pal_default_config                                ./build/obj/board.o (symbol from plugin)
+                                                  ./build/obj/hal.o (symbol from plugin)
+port_init                                         ./build/obj/chcore.o (symbol from plugin)
+                                                  ./build/obj/chinstances.o (symbol from plugin)
+stInit                                            ./build/obj/hal_st.o (symbol from plugin)
+                                                  ./build/obj/hal.o (symbol from plugin)
+st_lld_init                                       ./build/obj/hal_st_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_st.o (symbol from plugin)
+target_complete_programming                       ./build/obj/dfu_target.o (symbol from plugin)
+                                                  ./build/obj/usbdfu.o (symbol from plugin)
+target_flash_lock                                 ./build/obj/dfu_target.o (symbol from plugin)
+                                                  ./build/obj/usbdfu.o (symbol from plugin)
+target_flash_unlock                               ./build/obj/dfu_target.o (symbol from plugin)
+                                                  ./build/obj/usbdfu.o (symbol from plugin)
+target_flash_write                                ./build/obj/dfu_target.o (symbol from plugin)
+                                                  ./build/obj/usbdfu.o (symbol from plugin)
+target_get_max_fw_size                            ./build/obj/dfu_target.o (symbol from plugin)
+                                                  ./build/obj/usbdfu.o (symbol from plugin)
+target_get_timeout                                ./build/obj/dfu_target.o (symbol from plugin)
+                                                  ./build/obj/usbdfu.o (symbol from plugin)
+target_prepare_flash                              ./build/obj/dfu_target.o (symbol from plugin)
+                                                  ./build/obj/usbdfu.o (symbol from plugin)
+usbDisableEndpointsI                              ./build/obj/hal_usb.o (symbol from plugin)
+usbInit                                           ./build/obj/hal_usb.o (symbol from plugin)
+                                                  ./build/obj/hal.o (symbol from plugin)
+usbInitEndpointI                                  ./build/obj/hal_usb.o (symbol from plugin)
+usbObjectInit                                     ./build/obj/hal_usb.o (symbol from plugin)
+                                                  ./build/obj/hal_usb_lld.o (symbol from plugin)
+usbReceive                                        ./build/obj/hal_usb.o (symbol from plugin)
+usbStallReceiveI                                  ./build/obj/hal_usb.o (symbol from plugin)
+usbStallTransmitI                                 ./build/obj/hal_usb.o (symbol from plugin)
+usbStart                                          ./build/obj/hal_usb.o (symbol from plugin)
+                                                  ./build/obj/main.o (symbol from plugin)
+usbStartReceiveI                                  ./build/obj/hal_usb.o (symbol from plugin)
+usbStartTransmitI                                 ./build/obj/hal_usb.o (symbol from plugin)
+usbStop                                           ./build/obj/hal_usb.o (symbol from plugin)
+usbTransmit                                       ./build/obj/hal_usb.o (symbol from plugin)
+usbWakeupHost                                     ./build/obj/hal_usb.o (symbol from plugin)
+usb_lld_clear_in                                  ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+usb_lld_clear_out                                 ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+usb_lld_disable_endpoints                         ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+usb_lld_get_status_in                             ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+usb_lld_get_status_out                            ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+usb_lld_init                                      ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+usb_lld_init_endpoint                             ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+usb_lld_read_setup                                ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+usb_lld_reset                                     ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+usb_lld_set_address                               ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+usb_lld_stall_in                                  ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+usb_lld_stall_out                                 ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+usb_lld_start                                     ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+usb_lld_start_in                                  ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+usb_lld_start_out                                 ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+usb_lld_stop                                      ./build/obj/hal_usb_lld.o (symbol from plugin)
+                                                  ./build/obj/hal_usb.o (symbol from plugin)
+usbcfg                                            ./build/obj/usbdfu.o (symbol from plugin)
+                                                  ./build/obj/main.o (symbol from plugin)
